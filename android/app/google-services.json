@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1015044757760",
+    "project_id": "fullauth-ec68c",
+    "storage_bucket": "fullauth-ec68c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1015044757760:android:e34d8189472c5d6b843be5",
+        "android_client_info": {
+          "package_name": "com.example.fullauth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnNf3Jk-_gPw_VhzsoDfQYFSuvCSnTLx0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
